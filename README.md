@@ -10,12 +10,6 @@ This repository houses the cloud-native RESTful backend engine powering the **Sc
 
 ---
 
-## 📡 Live Production Gateways
-
-- 🚀 **Live Production API Gateway:** [Azure App Service Endpoint](https://scoutpuls-backend-fng0akf9akhyhghp.southeastasia-01.azurewebsites.net)
-- 🟢 **Microservice Health Status:** `GET` [Health Check Probe](https://scoutpuls-backend-fng0akf9akhyhghp.southeastasia-01.azurewebsites.net/health)
-
----
 
 ## 🛠️ Tech Stack Matrix
 
